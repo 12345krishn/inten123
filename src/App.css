@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #fffdf8;
+  color: #222;
+}
+
+h1, h2 {
+  margin-bottom: 10px;
+}
+
+.btn {
+  background: #e5733d;
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #c65e2d;
+}
+body, html, .App {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #fff6f0;
+  overflow-x: hidden;
+}
